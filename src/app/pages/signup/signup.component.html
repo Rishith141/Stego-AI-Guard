@@ -1,0 +1,19 @@
+<div class="hero-section auth-page">
+  <div class="glow-orb"></div>
+  <div class="login-card glass animate-in">
+    <h2>Create Account</h2>
+    <p>Join StegoAI-Guard for secure communications</p>
+    
+    <div class="form-group">
+      <input type="text" placeholder="Username" class="form-input" [(ngModel)]="userData.username">
+      <input type="email" placeholder="Email" class="form-input" [(ngModel)]="userData.email">
+      <input type="password" placeholder="Password" class="form-input" [(ngModel)]="userData.password">
+    </div>
+
+    <p class="error-msg" *ngIf="error">{{ error }}</p>
+
+    <button class="button button-large primary-btn" (click)='signup()'>Sign Up</button>
+    
+    <p class="switch-auth">Already have an account? <a routerLink="/login">Login</a></p>
+  </div>
+</div>
